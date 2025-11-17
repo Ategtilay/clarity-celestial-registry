@@ -1,0 +1,1 @@
+# clarity-celestial-registry
